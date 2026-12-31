@@ -42,7 +42,7 @@
         "@swimlane/ngx-graph": "10.0.0",
         "@vscode/codicons": "0.0.36",
         "@vscode/markdown-it-katex": "1.1.1",
-        "bootstrap": "5.3.6",
+        "bootstrap": "5.3.9",
         "compare-versions": "6.1.1",
         "core-js": "3.43.0",
         "crypto-js": "4.2.0",
